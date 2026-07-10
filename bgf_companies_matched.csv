@@ -1,0 +1,400 @@
+company_number,registered_name,company_status,date_of_creation,match_score,bgf_name,bgf_sector,bgf_location,reliability
+16697864,RAPPOR LTD,active,2025-09-05,0.95,Rappor,Infrastructure,South West,High
+12269506,LUFFY LTD,active,2019-10-18,0.91,Luffy AI,Technology,South East,High
+15299951,TRIMTECH THERAPEUTICS LIMITED,active,2023-11-21,1.04,TRIMTECH Therapeutics,Life Sciences,Ireland,High
+,,,,0.0,CroíValve,Life Sciences,South East,No match
+13379052,WILD FRONTIER STUDIOS LTD,active,2021-05-06,0.92,Wild Frontiers,Hospitality,London,High
+05775733,FIVIUM LTD,active,2006-04-10,0.95,Fivium,Technology,London,High
+16652718,SEDA ACADEMY CIC,active,2025-08-15,0.6,Seda,Life Sciences,North West,Medium
+17216870,TECHSPERT SERVICES LTD,active,2026-05-13,0.78,Techspert,Technology,London,High
+12359793,ORIGIN TECH LTD,active,2019-12-11,1.05,Origin Tech,Business Services,Yorkshire North East,High
+16783242,WORKBOOKS GROUP LTD,active,2025-10-14,0.84,Workbooks,Technology,South East,High
+07462310,UTELIZE COMMUNICATIONS LIMITED,active,2010-12-07,1.05,Utelize Communications,Technology,Midlands,High
+SC616461,CRUDEN BAY GARAGE LTD,active,2018-12-18,0.64,Cruden,Infrastructure,Scotland,Medium
+13910732,CELLULAR ORIGINS LIMITED,active,2022-02-11,1.0,Cellular Origins,Life Sciences,East England,High
+03792454,CITRUS-LIME LIMITED,active,1999-06-21,0.93,Citrus-Lime,Technology,North West,High
+15679804,OPTIMA ACCOUNTING LTD,active,2024-04-25,0.64,Optima,Business Services,Scotland,Medium
+SC621282,GRANITE AB10 LTD,active,2019-02-14,0.81,Granite,Media,Ireland,High
+08673698,ANTARES TMT LTD,active,2013-09-03,0.68,TMT ID,Technology,London,Medium
+06366466,CLEARSPHERE LTD,active,2007-09-11,1.05,ClearSphere,Healthcare,Ireland,High
+14097070,T-THERAPEUTICS LIMITED,active,2022-05-10,0.98,T-Therapeutics,Life Sciences,East England,High
+15437364,HEALTHSHARE MIND LTD,active,2024-01-23,0.91,Healthshare,Healthcare,London,High
+11637116,XAMPLA LTD,active,2018-10-23,0.95,Xampla,Energy,East England,High
+SC865172,CWC GROUP LTD,active,2025-10-03,1.02,CWC Group,Healthcare,Northern Ireland,High
+13288579,OPUS SAFETY LTD,active,2021-03-24,1.05,Opus Safety,Business Services,Midlands,High
+04936424,RAPIDROP UK LIMITED,active,2003-10-17,0.79,Rapidrop,Manufacturing,Midlands,High
+06357819,PMC LIMITED,active,2007-08-31,0.63,PMC,Technology,South West,Medium
+13549758,ECOVISER LIMITED,active,2021-08-05,0.82,Ecovis DCA,Business Services,Ireland,High
+07878590,CRONOFY LIMITED,active,2011-12-12,0.84,Cronofy,Technology,Midlands,High
+12908876,PHLUX TECHNOLOGY LTD,active,2020-09-28,1.09,Phlux Technology,Technology,South East,High
+11703979,OXFORD BRAIN DIAGNOSTICS LTD,active,2018-11-29,1.12,Oxford Brain Diagnostics,Life Sciences,East England,High
+14029293,OCL VISION GROUP LTD,active,2022-04-06,0.87,OCL Vision,Healthcare,London,High
+02690374,PAPERCHASE COMPUTERS LIMITED,active,1992-02-24,0.73,Paperchase,Business Services,London,High
+01277454,BESSEGES LIMITED,active,1976-09-16,0.87,Besseges,Infrastructure,North West,High
+NI616081,CONNECTED HEALTH LIMITED,active,2012-12-21,1.0,Connected Health,Healthcare,Northern Ireland,High
+,,,,0.0,Abselion,Life Sciences,South East,No match
+16819927,MIRACLE ACQUISITIONS LTD,active,2025-10-30,0.65,Miracle,Infrastructure,South East,Medium
+13014264,SULMARA GEO LIMITED,active,2020-11-12,0.74,Sulmara,Energy,Scotland,High
+16803935,ER PRODUCTIONS LTD,active,2025-10-22,1.07,ER Productions,Media,London,High
+15806856,TWENTY7TEC BIDCO LTD,active,2024-06-27,0.87,Twenty7tec,Technology,South West,High
+05723976,ITC SERVICE LIMITED,active,2006-02-28,0.93,ITC Service,Technology,Yorkshire North East,High
+,,,,0.0,DEScycle,Energy,London,No match
+06358081,PROVENTEQ LIMITED,active,2007-08-31,0.89,Proventeq,Business Services,South West,High
+06428022,BWP GROUP LIMITED,active,2007-11-15,0.89,BWP Group,Media,South East,High
+16597970,KUBUS COV LTD,active,2025-07-22,0.76,Kubus,Technology,South West,High
+09985072,SIGNIFY RESEARCH LIMITED,active,2016-02-03,1.0,Signify Research,Business Services,East England,High
+14154914,FLUOROK LIMITED,active,2022-06-07,0.84,FluoRok,Energy,South East,High
+09616956,PURAFFINITY LTD,active,2015-06-01,1.05,Puraffinity,Energy,London,High
+11595354,NANOSYRINX LTD,active,2018-09-29,1.03,NanoSyrinx,Life Sciences,East England,High
+15682527,PLANTEX LTD,active,2024-04-26,0.94,Plant-Ex,Food Drink,South West,High
+12407155,SUNSWAP LTD,active,2020-01-16,0.98,Sunswap,Automotive,South East,High
+07555682,DATASCOPE SYSTEMS LIMITED,active,2011-03-08,1.01,Datascope Systems,Technology,North West,High
+12892231,THE INSIGHTS FAMILY LIMITED,active,2020-09-21,1.03,The Insights Family,Business Services,North West,High
+09290629,TAPEREDPLUS LIMITED,active,2014-10-31,0.93,TaperedPlus,Infrastructure,Yorkshire North East,High
+05150600,SEVERN DRIVES & ENERGY LIMITED,active,2004-06-10,0.97,Severn Drives &#038; Energy,Energy,Midlands,High
+SC208037,EVOLVE LIMITED,active,2000-06-12,0.8,Evolve,Technology,North West,High
+12554709,OLIVER SWEENEY UK LIMITED,active,2020-04-14,0.92,Oliver Sweeney,Retail,London,High
+12993157,METRIC SEARCH LIMITED,active,2020-11-03,0.96,Metric Search,Business Services,Midlands,High
+16695583,GLACIER CLEAN ENERGY LTD,active,2025-09-04,0.94,Glacier Energy,Energy,Scotland,High
+10375137,PURECYBER LIMITED,active,2016-09-14,0.89,PureCyber,Technology,Wales,High
+08140860,MY PROPERTY BOX LTD,active,2012-07-12,1.08,My Property Box,Infrastructure,Yorkshire North East,High
+05599167,TEVALIS LIMITED,active,2005-10-20,0.84,Tevalis,Hospitality,Yorkshire North East,High
+15999832,NEWGEN AI LTD,active,2024-10-06,0.83,NewGen,Media,London,High
+03318973,EVENTMASTERS LIMITED,active,1997-02-14,0.91,Eventmaster,Hospitality,Ireland,High
+06870942,VOSAIO TRAVEL LIMITED,active,2009-04-06,0.64,Vosaio,Hospitality,London,Medium
+17254867,ELEVEN LTD,active,2026-06-01,0.95,Eleven,Media,North West,High
+11458830,BOXPHISH LTD,active,2018-07-11,1.0,Boxphish,Business Services,Yorkshire North East,High
+11253470,SKEWB LTD,active,2018-03-13,0.91,Skewb,Business Services,Midlands,High
+05455052,WOODLAND GROUP LIMITED,active,2005-05-17,0.98,Woodland Group,Manufacturing,Northern Ireland,High
+SC694432,WOBBLE GENOMICS LIMITED,active,2021-04-06,0.99,Wobble Genomics,Life Sciences,Scotland,High
+09698342,ELITE DYNAMICS UK LTD,active,2015-07-22,1.0,Elite Dynamics,Technology,North West,High
+BR015214,METPRO,closed,2010-03-15,1.0,Metpro,Manufacturing,Midlands,High
+10378857,AKULA LIVING LIMITED,active,2016-09-16,0.95,Akula Living,Manufacturing,Yorkshire North East,High
+11617905,VIANAUTIS BIO LIMITED,active,2018-10-11,0.96,ViaNautis Bio,Life Sciences,East England,High
+06027351,PURPLE LIMITED,dissolved,2006-12-13,0.6,Purple,Technology,North West,Medium
+13090918,ARTUS AIR LIMITED,active,2020-12-18,0.89,Artus Air,Climate,London,High
+11577529,STELLAR OMADA LTD,active,2018-09-19,1.07,Stellar Omada,Technology,Scotland,High
+11976635,MACH42 LIMITED,active,2019-05-02,0.8,Mach42,Advanced Tech,London,High
+10785033,THE AVOCADO COMPANY LIMITED,active,2017-05-23,0.85,The Avoca Clinic,Healthcare,Ireland,High
+NI686348,OCEAN CREST MARINE (UK) LIMITED,active,2022-03-04,0.93,Ocean Crest Marine,Infrastructure,Ireland,High
+12526594,KOOTH PLC,active,2020-03-19,0.91,Kooth,Healthcare,London,High
+12794924,PROMNI HEALTH LIMITED,active,2020-08-05,0.96,Promni Health,Healthcare,Yorkshire North East,High
+09391307,CAMBRIDGE ENERGY LIMITED,active,2015-01-15,1.0,Cambridge Energy,Climate,East England,High
+09283492,ENTIA LTD,active,2014-10-28,0.91,Entia,Life Sciences,London,High
+NI601620,NUADA LTD,active,2009-12-16,0.91,Nuada,Climate,Northern Ireland,High
+10498672,HELIO DISPLAY MATERIALS LIMITED,active,2016-11-28,1.05,Helio Display Materials,Technology,London,High
+06937095,ARCHUS LIMITED,active,2009-06-17,0.8,Archus,Healthcare,South West,High
+10930161,IDR LAW LIMITED,active,2017-08-23,0.84,IDR Law,Business Services,Yorkshire North East,High
+11478299,CYTED LTD,active,2018-07-23,0.91,Cyted,Life Sciences,East England,High
+10524936,BROMPTON LTD,active,2016-12-14,1.0,Brompton,Retail,London,High
+14877967,FRESH! AGENCY LTD,dissolved,2023-05-18,0.35,It&#8217;s Fresh!,Climate,London,Low
+10402485,NEWETT HOMES LIMITED,active,2016-09-29,0.95,Newett Homes,Infrastructure,Yorkshire North East,High
+13474140,GAUSSION LTD,active,2021-06-23,1.0,Gaussion,Climate,London,High
+10440336,VOICESCAPE LIMITED,active,2016-10-21,0.91,Voicescape,Technology,North West,High
+05993194,HEDGEHOG LAB LIMITED,active,2006-11-09,0.95,hedgehog lab,Technology,Yorkshire North East,High
+SC748024,KCALL HOLDINGS,active,2022-10-21,1.12,KCA Holdings,Technology,North West,High
+07258145,RECITE ME LIMITED,active,2010-05-19,0.89,Recite Me,Technology,Yorkshire North East,High
+11852138,SCRUMBLES LTD,active,2019-02-28,1.02,Scrumbles,Food Drink,London,High
+09462661,I.Q. ENDOSCOPES LTD,active,2015-02-27,1.01,IQ Endoscopes,Life Sciences,Wales,High
+SC222218,STC INSISO LTD,active,2001-08-15,1.03,STC INSISO,Business Services,Scotland,High
+09861034,BN CARE LTD,dissolved,2015-11-06,0.78,BN Care,Healthcare,South West,High
+12560803,MAXION THERAPEUTICS LIMITED,active,2020-04-16,1.03,Maxion Therapeutics,Life Sciences,East England,High
+14551628,CIVITEQ LIMITED,active,2022-12-20,0.84,Civiteq,Business Services,East England,High
+06585098,TRIBEPAD LTD,active,2008-05-06,1.0,Tribepad,Technology,Yorkshire North East,High
+10135505,BLUE I GROUP LIMITED,active,2016-04-20,0.89,Blue-i Group,Hospitality,Yorkshire North East,High
+13958328,CLARKE GROUP LTD,active,2022-03-05,1.06,Clarke Group,Manufacturing,Northern Ireland,High
+11392873,TEPEO LTD,active,2018-06-01,0.91,tepeo,Climate,South East,High
+02727158,MAKERS LIMITED,active,1992-06-30,0.8,Makers,Technology,London,High
+09846716,FAIR GAME MEDIA LIMITED,active,2015-10-28,0.72,Fairgame,Hospitality,London,High
+09817343,KOMI GROUP LTD,active,2015-10-09,1.03,KOMI Group,Media,North West,High
+13423560,ITD GLOBAL LTD,dissolved,2021-05-27,0.83,ITD Global,Retail,North West,High
+15311174,ACE INSPIRATIONS LTD,active,2023-11-27,1.03,Arc Inspirations,Food Drink,Yorkshire North East,High
+10317962,CHEESECAKE ENERGY LIMITED,active,2016-08-08,1.01,Cheesecake Energy,Climate,Midlands,High
+12423696,ENHANCED GENOMICS LIMITED,active,2020-01-24,1.01,Enhanced Genomics,Life Sciences,East England,High
+16111471,AB MAESTRO LTD,active,2024-12-02,0.92,BBC Maestro,Education,South West,High
+15954097,REVIVE ACTIVE LTD,dissolved,2024-09-12,0.87,Revive Active,Retail,Ireland,High
+10592658,DUBLIN MEATS LIMITED,active,2017-01-31,0.87,Dublin Meat Company,Food Drink,Ireland,High
+07130127,REACTIVE TECHNOLOGIES LIMITED,active,2010-01-19,1.04,Reactive Technologies,Climate,London,High
+04418991,MOA LTD,dissolved,2002-04-17,0.6,MOA,Life Sciences,South East,Medium
+13383748,THE GARDEN BUILDINGS GROUP LIMITED,active,2021-05-10,1.07,The Garden Buildings Group,Retail,South West,High
+02860589,THOMPSON & MORGAN (GROUP) LIMITED,active,1993-10-08,0.82,Thompson &#038; Morgan,Retail,South West,High
+SC467513,ELASMOGEN LIMITED,active,2014-01-15,0.89,Elasmogen,Life Sciences,Scotland,High
+11512819,ARUVR LIMITED,active,2018-08-13,0.76,ARuVR,Education,London,High
+11564457,HARNHAM LIMITED,active,2018-09-12,0.84,Harnham,Business Services,London,High
+04655948,MEDIA ZOO LIMITED,active,2003-02-04,0.89,Media Zoo,Media,London,High
+05701181,TRIANGLE FIRE SYSTEMS LIMITED,active,2006-02-07,1.04,Triangle Fire Systems,Infrastructure,London,High
+12533074,BSE GROUP LTD,dissolved,2020-03-25,0.82,BSE Group,Business Services,North West,High
+03759250,PANTHERA LIMITED,active,1999-04-26,0.87,Panthera,Life Sciences,North West,High
+04475496,CELERITY LIMITED,active,2002-07-02,0.87,Celerity,Technology,North West,High
+04202562,LOCATE BIO LIMITED,active,2001-04-20,0.91,Locate Bio,Life Sciences,Midlands,High
+13007389,ALPHA DEVELOPMENT GROUP LTD,active,2020-11-10,0.97,Alpha Development,Education,London,High
+04153644,EVOLUTION AQUA LIMITED,active,2001-02-05,0.98,Evolution Aqua,Manufacturing,North West,High
+SC689945,SCOTTISH DENTAL ASSOCIATION LIMITED,active,2021-02-22,0.82,Scottish Dental Care Group,Healthcare,Scotland,High
+10286725,APPRENTIFY LIMITED,active,2016-07-19,0.91,Apprentify,Education,North West,High
+SC510147,CHARACTER COMPLEX LIMITED,dissolved,2015-07-06,0.63,Character.com,Retail,Wales,Medium
+,,,,0.0,Aubren,Manufacturing,Ireland,No match
+SC421815,STRATHBERRY LIMITED,active,2012-04-12,0.93,Strathberry,Retail,Scotland,High
+10928406,STRIPE & STARE LIMITED,active,2017-08-23,0.88,Stripe &#038; Stare,Retail,South West,High
+14988940,AI PATHFINDER LTD,active,2023-07-07,0.89,Pathfinder Medical,Life Sciences,East England,High
+10943213,KYND LIMITED,active,2017-09-04,0.7,KYND,Technology,London,High
+09521988,MYZONE LTD,dissolved,2015-04-01,0.75,Myzone,Technology,Midlands,High
+17072096,OSL CAPITAL LTD,active,2026-03-05,0.53,OSL,Automotive,South West,Medium
+12310101,ANTSER LTD,active,2019-11-12,0.95,Antser,Education,Midlands,High
+10748692,TIGERS CHILDCARE LIMITED,active,2017-05-02,1.0,Tigers Childcare,Education,Ireland,High
+,,,,0.0,Ostoform,Life Sciences,Ireland,No match
+SC449255,KICK ICT LIMITED,active,2013-05-03,0.87,Kick ICT,Technology,Scotland,High
+09644055,SLIIDE LIMITED,dissolved,2015-06-17,0.6,Sliide,Media,London,Medium
+01244827,TRAVCORP GROUP LIMITED,active,1976-02-17,0.73,Travcorp,Hospitality,North West,High
+12411449,FOREFRONT RF LTD,active,2020-01-20,1.06,Forefront RF,Advanced Tech,East England,High
+10149809,WISERFUNDING LIMITED,active,2016-04-27,0.95,Wiserfunding,Business Services,London,High
+SC501751,VERSILIA LIMITED,active,2015-03-27,0.85,Versilia Solutions,Retail,South East,High
+12364000,HICOMPLY LTD,active,2019-12-16,1.0,Hicomply,Technology,Yorkshire North East,High
+SC565933,ISOL8 LIMITED,active,2017-05-15,0.76,isol8,Energy,Scotland,High
+15908455,AD WILLIAMS CONSULTING LTD,active,2024-08-20,0.79,AD Williams,Automotive,London,High
+06102489,VICTORIAN SLIDERS LTD,dissolved,2007-02-14,0.89,Victorian Sliders,Manufacturing,Wales,High
+06539208,DESANA LTD,active,2008-03-19,0.95,Desana,Technology,Scotland,High
+14653779,ELVIE LTD,dissolved,2023-02-10,0.71,Elvie,Retail,London,High
+10680704,ECHION TECHNOLOGIES LTD,active,2017-03-21,1.1,Echion Technologies,Climate,East England,High
+09468987,ARBOREA LTD.,active,2015-03-03,0.94,Arborea,Life Sciences,London,High
+11067024,SPEEDY FREIGHT LIMITED,active,2017-11-16,0.98,Speedy Freight,Business Services,North West,High
+SC490305,THE ARTISANAL SPIRITS COMPANY PLC,active,2014-11-03,1.06,Artisanal Spirits Company,Food Drink,Scotland,High
+,,,,0.0,THIS™,Food Drink,London,No match
+SC547789,BELLA & DUKE LIMITED,active,2016-10-14,0.85,Bella &#038; Duke,Retail,Scotland,High
+SC415532,ODRO LTD,active,2012-01-26,0.87,Odro,Technology,Scotland,High
+17026251,POLAR TECHNOLOGY BUYER LTD,active,2026-02-11,0.96,Polar Technology,Automotive,South East,High
+08045123,BLOOM PROCUREMENT SERVICES LTD,active,2012-04-25,0.92,Bloom Procurement,Business Services,Yorkshire North East,High
+06896144,CORA HEALTH LTD,active,2009-05-06,1.05,Cora Health,Healthcare,London,High
+13990155,JOLA LIMITED,active,2022-03-19,0.7,Jola,Business Services,Midlands,High
+08500211,TIDALSENSE LIMITED,active,2013-04-23,0.91,TidalSense,Life Sciences,East England,High
+11429590,CARISTO DIAGNOSTICS LIMITED,active,2018-06-22,1.03,Caristo Diagnostics,Life Sciences,South East,High
+10554632,AGILE SPRAY RESPONSE LTD,active,2017-01-10,1.11,Agile Spray Response,Automotive,Midlands,High
+08969798,PHOREMOST LIMITED,active,2014-04-01,0.89,PhoreMost,Life Sciences,East England,High
+08732893,E2E-ASSURE LIMITED,active,2013-10-15,0.91,e2e-assure,Technology,South West,High
+04716162,DRIVEWORKS LIMITED,active,2003-03-28,0.91,DriveWorks,Technology,North West,High
+17104651,STARK ACCOUNTS LTD,active,2026-03-19,0.63,Stark,Energy,London,Medium
+07880349,BRISANT SECURE LTD,active,2011-12-13,1.07,Brisant Secure,Manufacturing,Midlands,High
+02772373,FULFILMENTCROWD LTD,active,1992-12-10,1.08,fulfilmentcrowd,Retail,North West,High
+07231238,NORTHERN BUILDING PLASTICS LIMITED,active,2010-04-22,1.07,Northern Building Plastics,Infrastructure,Yorkshire North East,High
+16599658,CLOVERLEAF ALUMINIUM LIMITED,active,2025-07-22,0.33,ONYX,Infrastructure,South West,Low
+,,,,0.0,Vasorum,Life Sciences,Ireland,No match
+10430656,CAMBRIDGE GAN DEVICES LIMITED,active,2016-10-17,1.04,Cambridge GaN Devices,Climate,East England,High
+12913368,WOODALL GROUP LIMITED,active,2020-09-29,0.96,Woodall Group,Infrastructure,Midlands,High
+15855986,CSN GROUP LIMITED,active,2024-07-24,0.78,CSN Care Group,Healthcare,Scotland,High
+09083410,GENFLOW LTD,active,2014-06-12,0.98,Genflow,Media,London,High
+NI020574,CIRRUS LIMITED,active,1987-06-17,0.8,Cirrus,Technology,London,High
+11079291,SNIPPLE HOLDINGS LIMITED,active,2017-11-23,0.65,Snipple,Media,London,Medium
+03188485,OXA LIMITED,active,1996-04-19,0.63,Oxa,Advanced Tech,South East,Medium
+07418327,XCD HR LIMITED,active,2010-10-25,0.55,XCD,Technology,South West,Medium
+10405843,KINOMICA LIMITED,active,2016-10-01,0.87,Kinomica,Life Sciences,North West,High
+17198857,ORBEX LTD,active,2026-05-05,0.91,Orbex,Automotive,Scotland,High
+SC354270,DATUM360 LIMITED,active,2009-01-30,0.87,Datum360,Technology,Yorkshire North East,High
+11094202,PRECISION MEDICAL LIMITED,active,2017-12-04,0.91,Croom Precision Medical,Manufacturing,Ireland,High
+09971631,LUMENISITY LIMITED,active,2016-01-26,0.91,Lumenisity,Advanced Tech,London,High
+SC299625,CALNEX SOLUTIONS PLC,active,2006-03-27,1.09,Calnex Solutions,Business Services,Scotland,High
+15186175,HYBLE LTD,dissolved,2023-10-04,0.71,hyble,Technology,Scotland,High
+08153929,365 RESPONSE LIMITED,active,2012-07-24,0.95,365 Response,Technology,Yorkshire North East,High
+,,,,0.0,Moteefe,Retail,London,No match
+10389480,YORKSHIRE WILDLIFE PARK LIMITED,active,2016-09-22,1.05,Yorkshire Wildlife Park,Hospitality,Yorkshire North East,High
+03749987,UNRVLD LTD,active,1999-04-09,0.95,UNRVLD,Media,Wales,High
+SC031414,THE PAINT SHED LIMITED,active,1956-03-31,0.98,The Paint Shed,Retail,Scotland,High
+09484417,TOZARO LIMITED,active,2015-03-11,0.8,Tozaro,Life Sciences,East England,High
+05964250,A WILDERNESS WAY LIMITED,active,2006-10-11,1.0,A Wilderness Way,Healthcare,North West,High
+06462462,JURIBA LIMITED,active,2008-01-03,0.8,Juriba,Technology,London,High
+04954829,JUST DIGITAL LIMITED,active,2003-11-06,0.95,Just Digital,Business Services,Midlands,High
+08355043,BAYFIELDS GROUP LIMITED,active,2013-01-10,0.82,Bayfields Opticians,Healthcare,Yorkshire North East,High
+OC344729,AMDARIS LLP,dissolved,2009-04-06,0.78,Amdaris,Technology,South West,High
+12322336,247ACTION LTD,active,2019-11-19,0.77,Action24,Infrastructure,Ireland,High
+04946760,LOCALISED IP LIMITED,active,2003-10-29,0.82,Localised,Technology,South East,High
+00580737,EDGESCAN LIMITED,dissolved,1957-03-26,0.67,Edgescan,Technology,Ireland,Medium
+SC080155,DECORA LIMITED,active,1982-09-27,0.8,Decora,Manufacturing,Northern Ireland,High
+SC730859,ROI ALBERT LTD,active,2022-04-28,0.55,ROI,Technology,North West,Medium
+NI647702,APPLIANCE TESTING NI LTD,active,2017-08-30,0.72,Global App Testing,Technology,London,High
+01943787,EMMA BRIDGEWATER LIMITED,active,1985-09-03,1.0,Emma Bridgewater,Retail,Midlands,High
+13464921,A AND R DIGITAL LTD,active,2021-06-18,0.93,AND Digital,Technology,South West,High
+06581540,BLUE LIGHT CARD LTD,active,2008-04-30,1.08,Blue Light Card,Healthcare,Midlands,High
+06483814,ORBITAL EDUCATION LIMITED,active,2008-01-25,1.01,Orbital Education,Education,North West,High
+16677549,TEAM ACCESSORIES LTD,active,2025-08-28,1.09,TEAM Accessories,Automotive,Ireland,High
+SC615256,WINDOW SUPPLY COMPANY LTD,active,2018-12-03,1.11,Window Supply Company,Infrastructure,Scotland,High
+06557113,ORGANOX LIMITED,active,2008-04-07,0.84,OrganOx,Life Sciences,South East,High
+05885139,OFF-PISTE WINES LIMITED,active,2006-07-24,0.99,Off-Piste Wines,Food Drink,South West,High
+15408305,CURRENTBODY SKIN LTD,active,2024-01-12,0.91,CurrentBody,Retail,North West,High
+SC325433,WARACLE LIMITED,active,2007-06-13,0.84,Waracle,Technology,Scotland,High
+02902036,BF1SYSTEMS LIMITED,active,1994-02-24,0.91,bf1systems,Automotive,London,High
+02757012,JOLODA HYDRAROLL LIMITED,active,1992-10-19,1.0,Joloda Hydraroll,Manufacturing,North West,High
+16551444,APPNOVATION LTD,dissolved,2025-06-30,0.85,Appnovation,Technology,South West,High
+16976148,CHRISTOPHER WARD-JONES LTD,active,2026-01-20,0.96,Christopher Ward,Retail,South West,High
+04171412,BUY IT DIRECT LTD,active,2001-03-02,1.07,Buy it Direct,Retail,Yorkshire North East,High
+16318790,LIGHTFOOT ADVISORS LTD,active,2025-03-16,0.78,Lightfoot,Automotive,South West,High
+SC146277,MOULDED FOAMS LIMITED,active,1993-09-06,0.96,Moulded Foams,Manufacturing,Scotland,High
+14995018,A JOE G LTD,active,2023-07-11,0.49,Joe &#038; Seph&#8217;s,Food Drink,London,Low
+09194056,WINTERBROOK LTD,active,2014-08-29,1.05,Winterbrook,Infrastructure,Ireland,High
+13389952,BB7 LTD,dissolved,2021-05-12,0.6,BB7,Infrastructure,London,Medium
+07958404,OPERAM LIMITED,active,2012-02-21,0.8,Operam,Education,Yorkshire North East,High
+07149855,EQUILAW LIMITED,active,2010-02-08,0.84,Equilaw,Business Services,South West,High
+07553139,PLANIXS GRP LIMITED,active,2011-03-07,0.74,Planixs,Advanced Tech,North West,High
+03259222,ST PIERRE GROUPE LIMITED,active,1996-10-04,1.0,St Pierre Groupe,Food Drink,North West,High
+04665065,EVOKE CREATIVE LIMITED,active,2003-02-12,0.98,Evoke Creative,Media,North West,High
+09222517,BRINDLEYS HEALTHCARE LTD,active,2014-09-17,1.08,Brindley Healthcare,Healthcare,Ireland,High
+08694350,BIOCITY GROUP LIMITED,active,2013-09-17,0.96,BioCity Group,Life Sciences,Midlands,High
+07733419,UFORM LTD,active,2011-08-09,0.91,Uform,Manufacturing,Northern Ireland,High
+15837877,SPOKE AND GEAR LTD,active,2024-07-15,0.63,Spoke,Retail,London,Medium
+13832311,KOCHO LTD,dissolved,2022-01-06,0.71,Kocho,Technology,London,High
+07099708,RED INDUSTRIES LTD,active,2009-12-09,1.07,Red Industries,Waste Management,Midlands,High
+14933298,THE PARKLANDS GROUP LTD,active,2023-06-13,0.99,Parklands Group,Healthcare,Scotland,High
+06108621,GENEDRIVE PLC,active,2007-02-15,1.2,genedrive plc,Life Sciences,London,High
+12931492,UNIQUE XAVIER LIMITED,active,2020-10-06,0.75,Unique X,Media,North West,High
+15544913,ELEMENTS BUILDING SOLUTIONS LTD,active,2024-03-06,0.95,Elements Talent Solutions,Business Services,London,High
+09491883,NSS GROUP LTD,active,2015-03-16,1.02,NSS Group,Infrastructure,North West,High
+07979184,LOOPME LTD,active,2012-03-07,0.95,LoopMe,Media,London,High
+10282586,HELECLOUD LIMITED,dissolved,2016-07-16,0.69,HeleCloud,Technology,South West,Medium
+CS000321,REBOUND,,,1.0,ReBOUND,Retail,Midlands,High
+10549020,FOD MOBILITY GROUP LIMITED,active,2017-01-05,1.02,FOD Mobility Group,Automotive,Yorkshire North East,High
+01318147,AMAZON FILTERS LIMITED,active,1977-06-22,0.98,Amazon Filters,Infrastructure,London,High
+SL026870,MOLSON LP,active,2016-05-25,1.0,Molson,Infrastructure,South West,High
+10799624,MISS GROUP LIMITED,active,2017-06-02,0.91,Miss Group,Technology,North West,High
+02259954,SEASALT LIMITED,active,1988-05-18,0.84,Seasalt,Retail,South West,High
+03591102,VISUALISATION ONE LIMITED,active,1998-07-01,1.01,Visualisation One,Infrastructure,North West,High
+10884951,EMIXA INDUSTRY SOLUTIONS LIMITED,active,2017-07-26,0.36,OnePLM,Technology,South West,Low
+16710036,HYROCK LAND LTD,active,2025-09-11,0.75,Hydrock,Infrastructure,South West,High
+05799897,ONE MEDIA IP GROUP PLC,active,2006-04-28,1.1,One Media iP Group,Media,London,High
+14960196,EVOQUE DENTAL LAB LTD,active,2023-06-26,0.85,Evo Dental,Healthcare,London,High
+15796355,CMS ACCOUNTANCY LIMITED,active,2024-06-23,0.43,CMS,Automotive,Midlands,Low
+09392603,MISSION MARS LIMITED,active,2015-01-16,0.95,Mission Mars,Hospitality,North West,High
+15802145,CLICK TRAVEL MARKETING & PR LTD,active,2024-06-25,0.76,Click Travel,Technology,Midlands,High
+07148309,SALECYCLE LIMITED,active,2010-02-05,0.89,SaleCycle,Technology,Yorkshire North East,High
+11285848,DEVOPSGUYS LIMITED,dissolved,2018-04-03,0.55,DevOpsGroup,Technology,Wales,Medium
+06652349,APEX HOUSING SOLUTIONS LTD,active,2008-07-22,1.12,Apex Housing Solutions,Business Services,London,High
+,,,,0.0,Arcinova,Life Sciences,Yorkshire North East,No match
+09985703,GAIST HOLDINGS LIMITED,active,2016-02-03,0.57,Gaist,Advanced Tech,North West,Medium
+07450896,RUROC LIMITED,administration,2010-11-25,0.56,Ruroc,Retail,South West,Medium
+16835376,CLEARWAY GROUP (KENT) LTD,active,2025-11-05,0.92,Clearway Group,Infrastructure,London,High
+09704443,OPEN COSMOS LTD.,active,2015-07-27,1.01,Open Cosmos,Advanced Tech,London,High
+SC793634,IFA LTD,dissolved,2023-12-29,0.6,IFA,Automotive,Yorkshire North East,Medium
+09614775,TICKX LIMITED,active,2015-05-29,0.76,TickX,Technology,London,High
+04513809,DIANOMI PLC,active,2002-08-16,0.98,Dianomi,Media,London,High
+09956219,THE PLUM GUIDE LIMITED,active,2016-01-18,0.82,Plum Guide,Technology,London,High
+,,,,0.0,Crêpeaffaire,Food Drink,London,No match
+02797701,CHS HEALTHCARE LIMITED,active,1993-03-09,0.98,CHS Healthcare,Healthcare,Midlands,High
+SC068820,WALKER PRECISION ENGINEERING LIMITED,active,1979-07-13,1.07,Walker Precision Engineering,Automotive,Scotland,High
+12085080,APS GROUP LIMITED,active,2019-07-04,0.89,APS Group,Food Drink,North West,High
+16263780,COOPLANDS ELG LTD,active,2025-02-19,0.89,Cooplands,Food Drink,Yorkshire North East,High
+03030042,EUROPEAN BRAKING SYSTEMS LTD,active,1995-03-07,1.12,European Braking Systems,Automotive,North West,High
+05379768,CORNWALL INSIGHT LTD,active,2005-03-01,1.09,Cornwall Insight,Energy,London,High
+03507498,MEDIGOLD LIMITED,active,1998-02-10,0.85,Medigold Health,Healthcare,Midlands,High
+01163485,MONODRAUGHT LIMITED,active,1974-03-18,0.93,Monodraught,Infrastructure,South East,High
+07579363,ROC TECHNOLOGIES LIMITED,active,2011-03-25,1.0,Roc Technologies,Technology,South West,High
+NI667316,BOB & BERTS AYR LIMITED,active,2020-01-28,0.76,Bob &#038; Berts,Food Drink,Northern Ireland,High
+,,,,0.0,MorphCostumes,Retail,Scotland,No match
+01812912,NETCALL PLC,active,1984-05-01,1.2,Netcall plc,Technology,South East,High
+16682436,ADEPT LTD,active,2025-08-29,0.84,AdEPT Telecom,Technology,London,High
+05259846,CLOUDCOCO GROUP PLC,active,2004-10-14,0.61,ADEPT4 plc,Technology,North West,Medium
+03336134,CASTLETON TECHNOLOGY LIMITED,active,1997-03-19,1.03,Castleton Technology,Technology,Midlands,High
+09223439,BIGBLU BROADBAND LIMITED,active,2014-09-17,1.02,BigBlu Broadband plc,Business Services,South East,High
+04998151,TAX SYSTEMS LIMITED,active,2003-12-17,0.96,Tax Systems plc,Business Services,London,High
+FC042574,ACCSYS JERSEY LIMITED,active,2023-11-15,0.64,Accsys,Infrastructure,London,Medium
+00282204,VICTORIA P.L.C.,active,1933-12-01,0.9,Victoria,Manufacturing,Midlands,High
+08115425,TRIPTEASE LIMITED,active,2012-06-22,0.89,Triptease,Technology,London,High
+,,,,0.0,toucanBox,Retail,London,No match
+08309095,TAPDAQ LIMITED,dissolved,2012-11-27,0.6,Tapdaq,Technology,London,Medium
+05734810,PADDLE LIMITED,active,2006-03-08,0.8,Paddle,Technology,London,High
+13786831,NEW VOICE MEDIA LTD,dissolved,2021-12-07,0.81,NewVoiceMedia,Technology,London,High
+07529895,LANTUM LTD,active,2011-02-15,0.95,Lantum,Healthcare,London,High
+08467564,BALLPARK LTD,dissolved,2013-04-02,0.8,Ballpark,Technology,London,High
+15891239,LA GOUSTO ELEGANTE LTD,dissolved,2024-08-12,0.43,Gousto,Food Drink,London,Low
+09286531,GARRISON TECHNOLOGY LTD,active,2014-10-29,1.1,Garrison Technology,Advanced Tech,London,High
+CE030730,DICE,,,1.0,DICE,Hospitality,London,High
+10115230,FIREFLY LEARNING LIMITED,active,2016-04-10,1.0,Firefly Learning,Education,London,High
+SC479012,AIMBRAIN LTD,dissolved,2014-06-02,0.8,AimBrain,Advanced Tech,London,High
+08279232,RECORD SURE LIMITED,active,2012-11-02,0.89,Recordsure,Business Services,London,High
+03402993,ZONE LIMITED,liquidation,1997-07-14,0.5,Zone,Media,London,Medium
+09915927,STEVENSWOOD CONSTRUCTION LTD,active,2015-12-14,0.76,Stevenswood,Infrastructure,Scotland,High
+16715958,SLG LIMITED,active,2025-09-14,0.63,SLG,Retail,South West,Medium
+05721428,SENTRIC MUSIC LIMITED,active,2006-02-24,0.96,Sentric Music,Media,North West,High
+16553982,RVLV GROUP LTD,active,2025-07-01,0.98,RVL Group,Automotive,Midlands,High
+SC415808,RENEGADE SPIRITS LIMITED,dissolved,2012-01-31,0.8,Renegade Spirits,Food Drink,Scotland,High
+07630238,PREZOLA LIMITED,active,2011-05-11,0.84,Prezola,Retail,South West,High
+07907410,PPS EQUIPMENT HOLDINGS LIMITED,active,2012-01-12,0.8,PPS Equipment,Business Services,Midlands,High
+09701925,PLASTIQUES ART LIMITED,active,2015-07-24,0.78,Plastique,Manufacturing,London,High
+01985784,MOLECULAR PRODUCTS GROUP LIMITED,active,1986-02-04,1.06,Molecular Products Group,Manufacturing,London,High
+16823679,MFLOW LIMITED,active,2025-10-31,0.73,M-Flow,Energy,South East,High
+NI606392,BRAIDWATER LIMITED,active,2011-03-01,0.91,Braidwater,Infrastructure,Northern Ireland,High
+10818297,AABC RECYCLING LTD,active,2017-06-14,0.81,J&#038;B Recycling,Waste Management,Yorkshire North East,High
+07093184,THE GOOD CARE GROUP LONDON LIMITED,active,2009-12-02,0.92,The Good Care Group,Healthcare,London,High
+06640490,THE EXCHANGE LAB LTD,dissolved,2008-07-08,0.89,The Exchange Lab,Media,London,High
+SC342922,ENTIER LIMITED,active,2008-05-15,0.8,Entier,Food Drink,Scotland,High
+01685034,DOLPHIN HOMES LIMITED,active,1982-12-08,0.96,Dolphin Homes,Healthcare,South West,High
+09030163,CUSSINS LIMITED,active,2014-05-08,0.84,Cussins,Infrastructure,Yorkshire North East,High
+10052668,NONWOVENN LTD,active,2016-03-09,1.02,Nonwovenn,Manufacturing,South West,High
+SC098401,AUBIN LIMITED,active,1986-04-14,0.76,Aubin,Energy,Scotland,High
+04255378,SERTEC LIMITED,active,2001-07-19,0.8,Sertec,Manufacturing,Midlands,High
+10424156,APSU LTD,active,2016-10-12,0.87,APSU,Technology,South West,High
+09589005,FRONTROW LIMITED,active,2015-05-13,0.87,Frontrow,Energy,Scotland,High
+06778905,3SUN GROUP LIMITED,active,2008-12-23,0.91,3sun Group,Climate,London,High
+08970474,RIVERRIDGE LTD,dissolved,2014-04-01,0.83,RiverRidge,Waste Management,Northern Ireland,High
+01869659,ULTRA FINISHING LIMITED,active,1984-12-07,0.99,Ultra Finishing,Manufacturing,North West,High
+13106891,SETFORDS GROUP LIMITED,active,2020-12-31,0.73,Setfords,Business Services,London,High
+14768306,KIDS PLANET LONDON LTD,active,2023-03-30,0.87,Kids Planet,Education,North West,High
+06177891,VIRTUAL1 LIMITED,active,2007-03-22,0.87,Virtual1,Technology,London,High
+03821001,JOHNSONS AGGREGATES LIMITED,active,1999-08-06,1.03,Johnsons Aggregates,Waste Management,Midlands,High
+15010430,WOODALL-NICHOLSON LTD,active,2023-07-18,1.04,Woodall Nicholson,Automotive,North West,High
+10049313,OCEE INTERNATIONAL LTD,active,2016-03-08,1.1,Ocee International,Infrastructure,Midlands,High
+08691217,SOPHIA WEBSTER LIMITED,active,2013-09-16,0.98,Sophia Webster,Retail,London,High
+SC254742,CAMPION HOMES LIMITED,active,2003-08-26,0.96,Campion Homes,Infrastructure,Scotland,High
+03761340,RSK GROUP LIMITED,active,1999-04-28,0.89,RSK Group,Business Services,North West,High
+03802593,PHARMACY2U LIMITED,active,1999-07-08,0.91,Pharmacy2U,Technology,Yorkshire North East,High
+13076104,COPPER GREEN LTD,active,2020-12-10,1.01,Coppergreen,Hospitality,Yorkshire North East,High
+06642691,DIRECT ONLINE SERVICES LIMITED,active,2008-07-10,1.05,Direct Online Services,Retail,South West,High
+16296144,OLIVE COMMUNICATIONS LTD,active,2025-03-05,1.11,Olive Communications,Technology,Midlands,High
+05267378,ADESTRA LIMITED,dissolved,2004-10-22,0.64,Adestra,Media,South West,Medium
+05543524,ANSTEY HORNE & CO. LIMITED,active,2005-08-23,0.83,Anstey Horne,Infrastructure,London,High
+06425612,SOLID SOLUTIONS LIMITED,active,2007-11-13,0.99,Solid Solutions,Technology,Midlands,High
+01161241,RMS INTERNATIONAL UK LTD,active,1974-02-26,1.03,RMS International,Retail,North West,High
+05097507,ENVIRONMENTAL ESSENTIALS LIMITED,active,2004-04-07,1.06,Environmental Essentials,Infrastructure,Midlands,High
+16178655,GIGGLING FLAMES LIMITED,active,2025-01-13,0.85,Giggling Squid,Food Drink,London,High
+SC254053,KEENAN (RECYCLING) LIMITED,active,2003-08-11,0.96,Keenan Recycling,Waste Management,Scotland,High
+06923663,ACRO LIMITED,active,2009-06-03,0.7,Acro,Automotive,London,High
+06989536,TOTAL RECYCLING SERVICES LIMITED,active,2009-08-12,1.06,Total Recycling Services,Waste Management,Yorkshire North East,High
+08955879,PRODRIVE LIMITED,active,2014-03-24,0.87,Prodrive,Manufacturing,Midlands,High
+04286449,FOUR COMMUNICATIONS LIMITED,active,2001-09-12,1.03,Four Communications,Media,London,High
+17248701,SIMWORX ATTRACTIONS LIMITED,active,2026-05-29,0.61,Simworx,Manufacturing,Midlands,Medium
+08203105,BROADBAND SATELLITE SERVICES LIMITED,active,2012-09-05,1.07,Broadband Satellite Services,Business Services,North West,High
+16627841,A FINE REFLEX LTD,active,2025-08-04,0.7,Reflex Vans,Automotive,Midlands,High
+SC402747,ROVOP LIMITED,active,2011-06-30,0.76,ROVOP,Energy,Scotland,High
+12087626,BHR GROUP LIMITED,active,2019-07-05,0.89,BHR Group,Manufacturing,Midlands,High
+16649706,THE RETHINKING GROUP LTD,active,2025-08-14,0.9,Rethink Group,Business Services,London,High
+03208975,VYSIION LIMITED,active,1996-06-07,0.84,Vysiion,Technology,South East,High
+06217640,HORBURY GROUP LIMITED,active,2007-04-18,0.96,Horbury Group,Infrastructure,North West,High
+16996185,B BROWNHILLS LTD,active,2026-01-28,0.95,Brownhills Glass,Manufacturing,Midlands,High
+00350164,CHEMOXY INTERNATIONAL LIMITED,active,1939-03-03,0.59,Chemoxy,Manufacturing,Yorkshire North East,Medium
+11602053,JUMPSTART DESIGN LTD,active,2018-10-03,0.82,Jumpstart,Business Services,Scotland,High
+14581834,PURE PRINT LTD,dissolved,2023-01-10,0.78,Pureprint,Business Services,London,High
+SC881647,HOBSON GROUP LTD,active,2026-03-09,0.87,The Hobs Group,Business Services,North West,High
+05882994,ANLER SERVICES LIMITED,dissolved,2006-07-20,0.56,Renal Services,Healthcare,London,Medium
+07365954,CASSONE ART LIMITED,active,2010-09-06,0.79,Cass Art,Retail,London,High
+SC065757,DUNCAN AND TODD LIMITED,active,1978-09-01,0.99,Duncan and Todd,Retail,Scotland,High
+06963868,SYCURIO LIMITED,active,2009-07-16,0.37,Semafone,Technology,London,Low
+SC118652,PETROTECHNICS LIMITED,dissolved,1989-06-20,0.76,Petrotechnics,Energy,Scotland,High
+16522917,FURNITURE VILLAGE V LTD,active,2025-06-17,1.05,Furniture Village,Retail,London,High
+12113287,ECOVISION LIMITED,active,2019-07-19,0.89,Ecovision,Climate,South West,High
+05882567,TCL GROUP LIMITED,active,2006-07-20,0.89,TCL Group,Infrastructure,Midlands,High
+04474557,DECISION TECHNOLOGY LIMITED,active,2002-07-01,0.85,Decision Tech,Technology,London,High
+15731032,TCC GROUP LTD,active,2024-05-20,1.02,TCC Group,Business Services,London,High
+SC795713,SPEX APPEAL LTD,active,2024-01-18,0.62,SPEX,Energy,Scotland,Medium
+08432718,RUTLAND CYCLING 2013 LIMITED,active,2013-03-06,0.9,Rutland Cycling,Hospitality,Midlands,High
+01716002,PALMER HARGREAVES LIMITED,active,1983-04-18,1.01,Palmer Hargreaves,Media,Midlands,High
+15804218,VTL GROUP LTD,dissolved,2024-06-26,0.82,VTL Group,Automotive,Yorkshire North East,High
+SC280651,INOAPPS LIMITED,active,2005-02-24,0.84,Inoapps,Technology,Scotland,High
+03559880,WORKSHARE LIMITED,active,1998-05-08,0.89,Workshare,Technology,London,High
+05204405,SPRINGFIELD HEALTHCARE GROUP LIMITED,active,2004-08-12,1.07,Springfield Healthcare Group,Healthcare,Yorkshire North East,High
+05148523,CENNOX LIMITED,active,2004-06-08,0.8,Cennox,Business Services,London,High
+04207663,ABACUS LIMITED,dissolved,2001-04-27,0.6,Abacus,Media,London,Medium
+16086438,PRIMROSE LTD,active,2024-11-18,1.0,Primrose,Retail,South West,High
+NI641589,STATSPORTS GROUP LIMITED,active,2016-10-20,0.83,STATS Group,Energy,Scotland,High
+02871879,CELATON LIMITED,active,1993-11-15,0.84,Celaton,Advanced Tech,Midlands,High
+03731178,GCI LIMITED,active,1999-03-11,0.63,GCI,Technology,Midlands,Medium
+01480303,STATESMAN TRAVEL SERVICES LIMITED,active,1980-02-20,0.85,Statesman Travel Group,Business Services,London,High
+04768546,BENIFEX LIMITED,active,2003-05-18,0.75,Benefex,Technology,South West,High
+07809098,UNRULY CURLS LTD,active,2011-10-13,0.75,Unruly,Media,London,High
+06057204,L SQUARED LASERS LTD,active,2007-01-18,1.03,M Squared Lasers,Advanced Tech,Scotland,High
+03202237,THE COACHING INN GROUP LTD,active,1996-05-22,1.12,The Coaching Inn Group,Hospitality,Midlands,High
+05455445,GYMBOX LIMITED,active,2005-05-18,0.8,Gymbox,Hospitality,London,High
